@@ -9,7 +9,14 @@ ArrayList<ourRobots> rob- array list of robots representing our robots of a spec
 graph gr- the graph we paint, the graph is getting from the server.
 	Graph_Algo a – init the graph above to graph algo so we could make algorithms on him that helps us to play.
 All method of MyGameGUI:
-Void initGUI ()- In this method we init the graph from the server and find the scale for painting the game.
+Void initGUI ()- In this method we init the graph from the server and find the scale for painting the game. and the window will show up to give you the option to choose how to play , and what scenario you want to play.
+
+
+![bar](https://user-images.githubusercontent.com/57350330/72453633-15fb5080-37c8-11ea-99e8-7918c1bbcf51.jpeg)
+
+
+![choosescen](https://user-images.githubusercontent.com/57350330/72453654-1eec2200-37c8-11ea-9a6d-bc99b2c67188.jpeg)
+
 MyGameGUI() – default constructor.
 MyGameGUI (DGraph gr)- constructor that get graph and then use initGUI.
 Void paint (game_service game) – this is the main method of the class.
@@ -31,6 +38,9 @@ After placing the robots  the game will start , and a clock with the time left f
 For placing the robot and the movement of the robot we use mouse listener.
 Void moveManualRobots(game_service game)- we use this method for the playManual method.
 For move robot from one node to another we need to choose the robot we want to move , for choosing the robot you need to click on the robot and move him to node that connect to the node the robot is on with direct edge. After choosing where to move the robot we paint again.
+![addrobots](https://user-images.githubusercontent.com/57350330/72453666-24496c80-37c8-11ea-8da3-dd2d49324af4.jpeg)
+
+
 Void playAuto ()- in this method we give you the option to play the game automatically. 
 After painting the graph and fruits we put the robots smartly – choose the robots as close as we can to the fruits.
 After putting the robots the game will start , and the robots will move automatically on the graph to collect as much fruits as the can.
@@ -40,6 +50,8 @@ We choose for every robot the closest fruit for him that does not have a robot t
 Int nextNodeauto (game_service game) – choose the next node for the robot to go through.
 Void moveAutomaticallyRobots (game_service game)- choose a path of nodes the robot need to go through to get a fruit in the way mentioned above.
 Void putRobot (game_service game, int check) –  put a robot into the game service in a specific node , and add him to our array list of robots.
+
+![gameover](https://user-images.githubusercontent.com/57350330/72453687-2f040180-37c8-11ea-8150-1aa8e94a11b7.jpeg)
 ** when the game is over there will be a kml file named as the scenario number on the project folder location**
 
 
