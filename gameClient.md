@@ -1,6 +1,6 @@
 Game gui
 This package give you the option to get a scenario of game from the server, and play the game on your graph. 
-In this package we have two main classes: kml and MyGameGUI.
+In this package we have four main classes: MyGameGUI, playManual, playAuto and KML_Logger.
 MyGameGui: in this class we "communicate" with the server and get a scenario of game from the server and play this scenario.
 We have two options for play a scenario: auto and manual.
 In this class we have many properties, for example: 
