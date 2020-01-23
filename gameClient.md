@@ -43,6 +43,9 @@ Void saveToFile (String filename)- after the game is finished the kml file will 
 Void setfruit (String name)- set the fruits of the game into kml format
 Void setRobot (String name) – set the robots of the game into kml format.
 
+kml example:
+
+![knl](https://user-images.githubusercontent.com/57350330/72983135-53279a00-3de9-11ea-825e-5be2c63cd4d7.jpeg)
 
 For drawing the graph we use stdDraw ("https://introcs.cs.princeton.edu/java/stdlib/javadoc/StdDraw.html).
 
