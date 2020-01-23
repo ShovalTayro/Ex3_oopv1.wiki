@@ -15,6 +15,7 @@ this method returns an information about the given i.d. - the numbere of games t
 static int bestCase(int id) -
  in this method we read from the data base all of the player plays and save for every stage the best score of the stage (only when the player stand in the conditions of moves required in the stage.
 the method will return an array with the size[3][12] represent the points of the player , his moves and his rank compare to the other players.
+<img width="960" alt="stats" src="https://user-images.githubusercontent.com/57350330/72982591-160ed800-3de8-11ea-90fb-59c625171800.png">
 ***
 static int findStage(int num)- in this method we check on which scenario you are in the server compare to the information of the data base.
 for example scenario 11 is stage 5 on the data base.
@@ -23,3 +24,7 @@ the scenarrios played:0,1,3,5,9,11,13,16,19,20,null,23
 stage 10 is for every scenario that does not in the data base.(you can play the scenario but it wont change a thing in the data base).
 ***
 static int findcase(int num)- this method do the reverse of the method above.
+
+example for rank
+
+<img width="960" alt="rank" src="https://user-images.githubusercontent.com/57350330/72982590-15764180-3de8-11ea-888d-c756cdf48b56.png">
